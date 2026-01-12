@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "ES2018.Promise", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["apps/web/src/*"]
+    }
+  },
+  "include": [
+    "apps/web/src/**/*.tsx",
+    "libs/**/*.ts",
+    "libs/**/*.tsx",
+    "apps/web/src/**/*.ts",
+    "apps/web/src/**/*",
+    "libs/**/*.ts",
+    "libs/**/*.tsx",
+    "apps/**/*.ts",
+    "apps/**/*.tsx"
+  ]
+}
