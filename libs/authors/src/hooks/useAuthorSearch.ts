@@ -34,7 +34,6 @@ export function useAuthorSearch(query: string): UseAuthorSearchState {
                 setError(e as ApiError);
                 setData([]);
             })
-            .finally(() => setLoading(false));
 
         return () => controller.abort();
     }, [query]);

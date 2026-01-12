@@ -27,7 +27,6 @@ export function useCurrentUser(): UseCurrentUserState {
                 setError(e as ApiError);
                 setUser(null);
             })
-            .finally(() => setLoading(false));
 
         return () => controller.abort();
     }, []);
