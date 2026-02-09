@@ -72,7 +72,7 @@ To keep the system scalable and maintainable, **domain boundaries must be respec
 Example:
 ```ts
 // ✅ allowed
-Document {
+type Document {
   authorIds: string[];
 }
 
@@ -87,26 +87,9 @@ Cross-domain composition happens at the application layer, not inside libraries.
 - Use TypeScript strictly (no any)
 - Prefer explicit types at domain boundaries
 - Use named exports
-- Keep files small and focused
-
-### React
-- Use function components and hooks
-- Prefer controlled components
-- Avoid logic-heavy JSX
-- Keep side effects inside hooks
 
 ### Naming
 
 - camelCase for variables and functions
 - PascalCase for components and types
 - File names match their primary export
-
-## Accessibility
-
-Accessibility is a first-class concern.
-Minimum expectations:
-
-- All inputs have associated labels
-- Interactive elements are keyboard accessible
-- Avoid clickable non-semantic elements (div, li) without proper roles
-- Loading, empty, and error states are communicated clearly
